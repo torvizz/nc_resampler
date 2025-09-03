@@ -1,0 +1,4 @@
+xarray>=2023.0.0
+numpy>=1.21.0
+pyresample>=1.25.0
+netCDF4>=1.6.0
